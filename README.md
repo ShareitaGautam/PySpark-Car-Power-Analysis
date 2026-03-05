@@ -36,7 +36,7 @@ Define the schema and load the data into a Spark DataFrame.
 
 ### 3. Add Constant Column
 
-### 4. Create Derived Column
+### 4. Create Derived Columna: New column created from existing column(s) using a calculation or rule i.e. kilowatt_power = horsepower * 1000
 
 ## Final Output
 
